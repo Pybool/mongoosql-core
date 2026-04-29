@@ -825,8 +825,6 @@ export async function up(ctx: MigrationContext): Promise<void> {
 
 ## License
 
-## License
-
 This project is licensed under the MIT License.
 
 You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this software.
