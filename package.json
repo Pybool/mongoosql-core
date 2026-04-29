@@ -1,0 +1,44 @@
+{
+  "name": "mongoosql-core",
+  "version": "0.1.4",
+  "description": "Mongoose-style ORM that runs on MongoDB, PostgreSQL, and MySQL",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mongoosql": "./dist/migration/cli.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": ["orm", "mongoose", "postgres", "mysql", "mongodb", "query-builder", "migrations"],
+  "author": "Emmanuel Eko",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pybool/mongoosql-core"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0",
+    "pg": "^8.11.0",
+    "mysql2": "^3.6.0"
+  },
+  "peerDependencies": {
+    "mongodb": ">=5.0.0",
+    "pg": ">=8.0.0",
+    "mysql2": ">=3.0.0",
+    "ts-node": ">=10.0.0"
+  },
+  "peerDependenciesMeta": {
+    "mongodb": { "optional": true },
+    "pg":      { "optional": true },
+    "mysql2":  { "optional": true },
+    "ts-node": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/pg": "^8.10.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

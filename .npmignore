@@ -1,0 +1,4 @@
+src/
+*.ts
+!dist/**/*.d.ts
+tsconfig.json
